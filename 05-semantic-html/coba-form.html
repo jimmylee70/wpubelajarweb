@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coba Form</title>
+  </head>
+  <body>
+    <form>
+      <h1>Coba Latihan Menggunakan Form</h1>
+      <label for="lnama"
+        >Nama lengkap: <input type="text" id="lnama" name="mnama" required autocomplete="off" placeholder="Nama Lengkap" /></label
+      /></label>
+      <br />
+      <label for="ljenkel">Jenis Kelamin: 
+        <input type="radio" id="ljenkel1" name="mjenkel" value="laki-laki" required checked />
+        <label for="ljenkel1">Laki-laki</label>
+        <input type="radio" id="ljenkel2" name="mjenkel" value="perempuan" required />
+        <label for="ljenkel2">Perempuan</label>
+      </label>
+      <br />
+
+      <label for="ldop">Date of Place: <select id="ldop" name="mdop" required>
+        <option value="">-- Pilih Kota --</option>
+        <option value="JKT">Jakarta</option>
+        <option value="SBY">Surabaya</option>
+        <option value="BDG">Bandung</option>
+        <option value="YOG">Jogyakarta</option>
+        <option value="MDN">Medan</option>
+      </select></label>
+
+      <label for="ldob">, Date: <input type="date" id="ldob" name="mdob" required /></label>
+      <br />
+      <label for="lhobby">Hobby: </label><br />
+      <input type="checkbox" id="lhobby1" name="mhobby1" value="Swiming" />
+      <label for="lhobby1">Rengan</label>
+      <br />
+      <input type="checkbox" id="lhobby2" name="mhobby2" value="Jogging" />
+      <label for="lhobby2">Jogging</label>
+      <br />
+      <input type="checkbox" id="lhobby3" name="mhobby3" value="Running" />
+      <label for="lhobby3">Berlari</label>
+      <br />
+
+
+      <br />
+      <label for="lemail">Email: <input type="email" id="lemail" name="memail" required /></label>
+      <br />
+      <label for="lalamat">About Me: </label>
+      <br />
+      <textarea id="lalamat" name="malamat" cols="50" rows="5" required>Saya adalah .....</textarea>
+      <br />
+      <button type="submit" style="background-color: blue; color: white;">Kirim 📨</button>
+    </form>
+  </body>
+</html>
