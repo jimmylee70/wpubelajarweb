@@ -8,49 +8,135 @@
   <body>
     <form>
       <h1>Coba Latihan Menggunakan Form</h1>
-      <label for="lnama"
-        >Nama lengkap: <input type="text" id="lnama" name="mnama" required autocomplete="off" placeholder="Nama Lengkap" /></label
-      /></label>
-      <br />
-      <label for="ljenkel">Jenis Kelamin: 
-        <input type="radio" id="ljenkel1" name="mjenkel" value="laki-laki" required checked />
-        <label for="ljenkel1">Laki-laki</label>
-        <input type="radio" id="ljenkel2" name="mjenkel" value="perempuan" required />
-        <label for="ljenkel2">Perempuan</label>
-      </label>
-      <br />
+      <table cellpadding="10">
+        <tr>
+          <td>
+            <label for="lnama">Nama lengkap:</label>
+          </td>
 
-      <label for="ldop">Date of Place: <select id="ldop" name="mdop" required>
-        <option value="">-- Pilih Kota --</option>
-        <option value="JKT">Jakarta</option>
-        <option value="SBY">Surabaya</option>
-        <option value="BDG">Bandung</option>
-        <option value="YOG">Jogyakarta</option>
-        <option value="MDN">Medan</option>
-      </select></label>
+          <td>
+            <input
+              type="text"
+              id="lnama"
+              name="mnama"
+              required
+              autocomplete="off"
+              placeholder="Nama Lengkap"
+            />
+          </td>
+        </tr>
 
-      <label for="ldob">, Date: <input type="date" id="ldob" name="mdob" required /></label>
-      <br />
-      <label for="lhobby">Hobby: </label><br />
-      <input type="checkbox" id="lhobby1" name="mhobby1" value="Swiming" />
-      <label for="lhobby1">Rengan</label>
-      <br />
-      <input type="checkbox" id="lhobby2" name="mhobby2" value="Jogging" />
-      <label for="lhobby2">Jogging</label>
-      <br />
-      <input type="checkbox" id="lhobby3" name="mhobby3" value="Running" />
-      <label for="lhobby3">Berlari</label>
-      <br />
+        <tr>
+          <td>
+            <label for="ljenkel">Jenis Kelamin:</label>
+          </td>
+          <td>
+            <input
+              type="radio"
+              id="ljenkel1"
+              name="mjenkel"
+              value="laki-laki"
+              required
+              checked
+            />
+            <label for="ljenkel1">Laki-laki</label>
+            <input
+              type="radio"
+              id="ljenkel2"
+              name="mjenkel"
+              value="perempuan"
+              required
+            />
+            <label for="ljenkel2">Perempuan</label>
+          </td>
+        </tr>
 
+        <tr>
+          <td>
+            <label for="ldop">Place of Birth:</label>
+          </td>
+          <td>
+            <select id="ldop" name="mdop" required>
+              <option value="">-- Pilih Kota --</option>
+              <option value="JKT">Jakarta</option>
+              <option value="SBY">Surabaya</option>
+              <option value="BDG">Bandung</option>
+              <option value="YOG">Jogyakarta</option>
+              <option value="MDN">Medan</option>
+            </select>
+          </td>
+        </tr>
 
-      <br />
-      <label for="lemail">Email: <input type="email" id="lemail" name="memail" required /></label>
-      <br />
-      <label for="lalamat">About Me: </label>
-      <br />
-      <textarea id="lalamat" name="malamat" cols="50" rows="5" required>Saya adalah .....</textarea>
-      <br />
-      <button type="submit" style="background-color: blue; color: white;">Kirim 📨</button>
+        <tr>
+          <td>
+            <label for="ldob">Date of Birth: </label>
+          </td>
+          <td>
+            <input type="date" id="ldob" name="mdob" required />
+          </td>
+        </tr>
+
+        <tr>
+          <td>
+            <label for="lhobby">Hobby: </label>
+          </td>
+
+          <td>
+            <input
+              type="checkbox"
+              id="lhobby1"
+              name="mhobby1"
+              value="Swiming"
+            />
+            <label for="lhobby1">Renang</label>
+
+            <input
+              type="checkbox"
+              id="lhobby2"
+              name="mhobby2"
+              value="Jogging"
+            />
+            <label for="lhobby2">Jogging</label>
+
+            <input
+              type="checkbox"
+              id="lhobby3"
+              name="mhobby3"
+              value="Running"
+            />
+            <label for="lhobby3">Berlari</label>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="lemail">Email: </label>
+          </td>
+
+          <td><input type="email" id="lemail" name="memail" required /></td>
+        </tr>
+        <tr>
+          <td>
+            <label for="laboutme">About Me: </label>
+          </td>
+          <td>
+            <textarea
+              id="laboutme"
+              name="maboutme"
+              rows="4"
+              cols="50"
+              placeholder="Tulis tentang diri anda disini..."
+            ></textarea>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2" align="right">
+            <button type="submit" style="background-color: blue; color: white">
+              Kirim
+            </button>
+          </td>
+          <td></td>
+        </tr>
+      </table>
     </form>
   </body>
 </html>
